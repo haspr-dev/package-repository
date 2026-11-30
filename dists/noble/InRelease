@@ -8,42 +8,42 @@ Codename: noble
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Sun, 29 Nov 2026 20:00:52 +0000
+Date: Mon, 30 Nov 2026 06:42:49 +0000
 MD5Sum:
- 02ee21e3ae295ac999733e5a23cfc4c6      235 Release
- f16ac5b77bbd6f265e0746b1f00879ca      583 main/binary-amd64/Packages.gz
+ 5d96343e22e357d7fe60cb1c33a6e974      235 Release
+ 1a43af659a419e29ee5683b55965d848      583 main/binary-amd64/Packages.gz
  063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
  f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
- 9c6011b4af4cfb88ea10d8098a04fa28       29 main/binary-all/Packages.gz
+ 5a5bccecc0a2075033f03a573464182c       29 main/binary-all/Packages.gz
  fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
- 7e6c0a51b0f1f3a87789eeb9a4a0ea62      583 main/binary-arm64/Packages.gz
+ 8f479e7d07023ac0a44daaf2eb5fcb1b      583 main/binary-arm64/Packages.gz
  e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
 SHA256:
- f458182db7e3e85a58924f4da1b9634d34da7d2c202daef1e583afd7e4609871      924 Release
- f6adbf3eb5053b2ededf8ff9cc2bfe10cb519f2a72e20bcd6027d2690a138414      583 main/binary-amd64/Packages.gz
+ ed21cc8b7c3043d3a2cc420e22c7690547b04a8090ba9d57f33da2171aa5cf03      924 Release
+ 018d92560439daf013de1e49eaa9e3b3d0d43661003cefe06951e31c0f0a158e      583 main/binary-amd64/Packages.gz
  f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
  8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
- 0bad45d7670ffab6c2dd2a0f5fd3d5f17cea1bdc41dd3034913083286ac2ecf1       29 main/binary-all/Packages.gz
+ 7dbb85854d2196111fddb32ff04871fb6930a65e7457d8f7e45fd4f92077aa72       29 main/binary-all/Packages.gz
  230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
- 243a986ea7eb7403e422ab7aa093e1409c3c9232a749b5018c4eebe66cf7193f      583 main/binary-arm64/Packages.gz
+ ffe7debca6a59b774bfc875aab0e50a2c05f83755429cb08b6a8dea280b0d74c      583 main/binary-arm64/Packages.gz
  1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE8fOdUaz8J3V79NkhRF0dqUITHA4FAmsMhHQACgkQRF0dqUIT
-HA7Uxw/+LGj/F740Mkki9SOnC8Y1/wemEzXUS7x+8LlCQrxqR1Uxs9ESCYBT2xjl
-vpHTzAD8NshnmXzglaat8EIQayv7QB11yfYmiSt9CzD27HJA8J012yQ2iV5kcMG6
-jZ3EjvB5qCwuVwa3axpxa83yqnhC7JMNOoLWvkEI0LR41ZpAzJMldY0ErXK26KbY
-Q/xfvhHBdMEOqldvnjJE6aTJNchIxfymNtony7TycSdN9ZCst855PpRUNNTomX6Q
-4IFMtLD3zRE03gng3xL1HwXnuE2OdFFdn+MDD5a3Vl/WNuSOqEwQ0xk4LT9mb88n
-jDiIVeehExXBhelHELu/5GW0LnZVDusU8njCUJZr7RlbNznWRTQpH/ikTpLiCbVC
-/7rlhODYOWGUkNBA8oNeoU7SdQrRE38pirrxPxEUc89o8FeOFVHdIr1Q6WS6jG0d
-2xFJ5QMGPrnBHCB4uc5t51G2a0QV/AQLwuwEXe127iKfI4tynQjMIFXn/yzAUZEH
-Kh0mrJp6f5hCP3oIYgVEgs0VMDS8ui0iw9V1GQK4LN7kSry8RY9FFvI6UGw0Lblx
-EO31MnXhS7j1xFcHQquXnyenwAOk4hOZYbNV2d5kbnPMivw4FdDlc0PqUbR0E0yL
-KeAoObJ16cSLcbzXU2sF1dWIg1a/akuwpML/mAiDFlUj27ViRwQ=
-=1pH/
+iQIzBAEBCgAdFiEE8fOdUaz8J3V79NkhRF0dqUITHA4FAmsNGukACgkQRF0dqUIT
+HA5VAg//Uv5my6dez4XWXpM+osGZ+MI3HUbYkSNISq16WDA0s6vcZN4LjSRg13pJ
+9bZG3PlJqF798M+06oOYBSkjceUqb5FqV+ZyVGoor628u3PisF98WJuV0jHW5RtD
+qn5X/rXK9BPyiLIOEazo50ptr6xS/Fof7ETJZIDMJk2sW60JWqlloL751FpSzQ9A
+2kANL6O7mZjH8RN2eIwPvMPyk+Oo6LnEfSeUSsF26fbhylThNVrtjJ9G/9gJw8Nf
+QtZmurP81NUBNjqgOg2FmS33dstOZ7lnzWslUlilERdqdQyp0mDyMKvGAGh/5fEd
+oY3p/jzIm8vP2KdIbD2KiplfHFnuhQ142jMAYBEApGIsIeOo4Lxw9YMfrWpyw9ri
+s+WexW1PMz3fapuTiPSh3Wg7+u2iEPQQVsNjzO8kgsX9KABbumXrxHQdovAxJwsR
+cqGJ6x35Rt83c7YoxaLGmI5Z4zfFRtd0KOKyxkV9ntZO4T4pwMmDWAGEIIpdQPHP
+Dai6ooJz2BY2OwTIgHxvQ/tUhjsFK11F7fkw02P36wnLxxgcWqTtZHjfHwvCSdmu
+FWX1WCV2BScomIABW9o9Sn5BgTT7JXEpKF5b7sXbwp2/rmvSoGlsxKKSEswEUgk8
+9UmyaIWSXVnx7dADEGyjduZ+vSbLFY1g+xY/eo9psg4+68q1qHU=
+=TXNc
 -----END PGP SIGNATURE-----
