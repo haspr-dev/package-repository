@@ -1,0 +1,30 @@
+Origin: Haspr
+Label: Haspr
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64 all
+Components: main
+Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
+Date: Sat, 05 Dec 2026 06:28:49 +0000
+MD5Sum:
+ c77ea57398f9c0cbdadcfec0df21248f      237 Release
+ 263ef54c0d599667c79a2e73567f8833      583 main/binary-amd64/Packages.gz
+ 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
+ f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
+ 0c0d865c60269227483f79a2d6f96b2c       29 main/binary-all/Packages.gz
+ fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
+ 8f83f0edc2a7b3e027ea54b89833362d      583 main/binary-arm64/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ 086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
+SHA256:
+ 706dd2cbe215779c76aa2f08af679d61ed50b2e390c9a2658cb909d76e0f662e      926 Release
+ fa682c5ccc28a02dbdbffce5c1c843c18522f2f51b82a0c8aefcb7cda84c6b55      583 main/binary-amd64/Packages.gz
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
+ 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
+ a9f2ea006c7df5c7bc8ba641a0dc3426e2e3922b65dd9a6c8b6b1d1098ed9a6f       29 main/binary-all/Packages.gz
+ 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
+ fe585ecccd485afea9c74989827570d648331621d644198041dc9e83dec3388e      583 main/binary-arm64/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ 9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
