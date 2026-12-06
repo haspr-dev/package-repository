@@ -5,26 +5,26 @@ Codename: jammy
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Sun, 06 Dec 2026 06:14:26 +0000
+Date: Sun, 06 Dec 2026 19:57:58 +0000
 MD5Sum:
- aabae9eccfd7c99a9102430a7d793e91      235 Release
- d72bb3daabf23177a753c0e239c2c76f      583 main/binary-amd64/Packages.gz
+ 1c92f701dd6a136936370d9a60a1d04f      235 Release
+ a1c30597524e0f41239e8b40c3092531      583 main/binary-amd64/Packages.gz
  063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
  f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
- 4fe75e4cefdd7e6a7091280df0dd9b71       29 main/binary-all/Packages.gz
+ 536852dad6897da01627b2836041470e       29 main/binary-all/Packages.gz
  fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
- 15dc344f468b0a61ca44ff4aa6a13e9f      583 main/binary-arm64/Packages.gz
+ 75dcdd8f2f79e38f292d50e07606024b      583 main/binary-arm64/Packages.gz
  e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
 SHA256:
- 3d0f71b49418944687eac7368b337aac1c6a50f8722d4e500c6f02e356e43904      924 Release
- 9240c58a64e861d78c0348d1b4cfb1eb7da88c0e01dd75001086faf398cf670e      583 main/binary-amd64/Packages.gz
+ 1aea04b8773314be67df21e8fde73dac33a8b6272a4a74be5bd4e48fe130f08b      924 Release
+ 250644aa6f55eb32934369f500a08821c1a179178908f950fd1ad27db47a29e5      583 main/binary-amd64/Packages.gz
  f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
  8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
- 0c3ed811085ef517267121af45d91112e3c4c2e82798639280f72720aa0ca38d       29 main/binary-all/Packages.gz
+ 8df805bdf16f9ea63cee3cc3d4661656fc97c5df691d4b4af64c772c9e67eb73       29 main/binary-all/Packages.gz
  230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
- 2084c43f274fe8cb4b5ccd0151668e9e53a5babfd71c7e227ecca275ac8e6fa1      583 main/binary-arm64/Packages.gz
+ bed7a90ddbd0620433f4abdc1f76ed2292a9581bf2f3b24b20ecec118dfe3abd      583 main/binary-arm64/Packages.gz
  1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
