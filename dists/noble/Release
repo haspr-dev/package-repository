@@ -5,26 +5,26 @@ Codename: noble
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Thu, 17 Dec 2026 12:32:19 +0000
+Date: Thu, 17 Dec 2026 21:51:35 +0000
 MD5Sum:
- a2825793a38b20760f930ac6d511703d      235 Release
- 2cda9838f7d07886df2660b110b90eea      583 main/binary-amd64/Packages.gz
- 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
- f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
- ffce9d23f866104c339abb01f30b86b6       29 main/binary-all/Packages.gz
- fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ b372740e4bac2c01040a4066d8cd528b       29 main/binary-all/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
- 711abd804e0bf5d6b5cd380e58624cd9      583 main/binary-arm64/Packages.gz
- e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ 973893b021742ada38d86d8fda91fb7a      583 main/binary-arm64/Packages.gz
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ ee4b21a1d36a5cbb5b68b4cbaea098ee      583 main/binary-amd64/Packages.gz
+ f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
+ 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
+ 11f9f309d6f3433a76b6e8e9af8c0b52      865 Release
 SHA256:
- b016a0ee9046c05b249afd2c86c44709511cceac75e5f2ad2c76842c83fb24fd      924 Release
- 6d22aa41b43bf6688bbafb7801ba4831bf2295c5a864b69efa0bd47005e4ebdb      583 main/binary-amd64/Packages.gz
- f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
- 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
- 9651e47854d3adb9fd6cece73ae90582348723c5ba472c0e70ea57ce9b24f561       29 main/binary-all/Packages.gz
- 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ 70cb0d2763996e793630fc8de64cb2c72f768a0cc06b3da7b9afd623656c9826       29 main/binary-all/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
- c3766f05a92a7462a0b4c6cb26222038da16e603e8d9967837c0a20df7d1875b      583 main/binary-arm64/Packages.gz
- 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ b2685e0a9c67a600c3c2a2ddfe645c8ac709ddf76858ded4b50bfd84af3f5407      583 main/binary-arm64/Packages.gz
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ df26582d3c2adce17b92e8ad1a0d3f9a4362cf06f64e893c970421a301df1b99      583 main/binary-amd64/Packages.gz
+ 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
+ 1008b066998cf3cdd8368492023ae53b81eecd2bbea19f11d89a36c87ea1e5c0     1842 Release
