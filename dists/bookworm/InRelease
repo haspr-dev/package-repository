@@ -8,42 +8,42 @@ Codename: bookworm
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Thu, 17 Dec 2026 21:51:33 +0000
+Date: Fri, 18 Dec 2026 04:18:32 +0000
 MD5Sum:
- 4047742eeff1bf6be2e592df719d599b       29 main/binary-all/Packages.gz
+ e080ef452d0cb8e521347c2ea89d37eb       29 main/binary-all/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
  fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
- 135e3f2a516a4e09fefcf7e43790c328      583 main/binary-arm64/Packages.gz
+ fa6e4041add52e55a023b272e47986d3      583 main/binary-arm64/Packages.gz
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
  e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
- 7067903781c90833558d8700809f706b      583 main/binary-amd64/Packages.gz
+ bc5749e307f5dd5076ee7da3ba09c8fb      583 main/binary-amd64/Packages.gz
  f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
  063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
- 0418ebc5967b79ab4224e5118dc93be0      871 Release
+ 92e9253d3bce5e6ebe0fd54370ec7754      871 Release
 SHA256:
- 23386102ece40b9cb30d3581bb822dd49ae46afcbac45ffd69f8659978861fe8       29 main/binary-all/Packages.gz
+ cd21854695d3cb2618101e71bb51ccb8f33aacc73da2183dacf53e34022a33d7       29 main/binary-all/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
  230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
- e5468b63376851a10e7bf5d906ef02cb0900680c228668aff4258e56b5552b6e      583 main/binary-arm64/Packages.gz
+ d6fed014c812dccfe2ccf44b4b26d39acda185aca310bfcdd2796b80807feff4      583 main/binary-arm64/Packages.gz
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
  1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
- 1aa994956ecbdf7cbcbadaecf82687338297a6d102fd7bac52b25fdb96f2716f      583 main/binary-amd64/Packages.gz
+ 004ed8027626f2b607b3be9b6cadf85962de4385bf527684d6427d880a01681f      583 main/binary-amd64/Packages.gz
  8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
  f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
- ab6e4ab9ba9803357a50bffafaa1dfefccdfd1f091113731b02ef35c38fa666f     1848 Release
+ 9d4283ba323de4cc1811cd8a7ad73b1d64be0a51dbf80948563801a15db20fb4     1848 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE8fOdUaz8J3V79NkhRF0dqUITHA4FAmskWWUACgkQRF0dqUIT
-HA76YA/+M2BygZpottOzJpeDOe6w0KkMDUFUFihBVk81kwiT1Vs1Lm/7T/rOhzw1
-Q95PfXnQ0lU8bUnYJZO4TEQ4NmsTm7LEpJkEPUtdwiM5wgTA8a9O6HHGFpcgbu5F
-jXvDjgcup5HwLBv6PEJNuvVGPNNMaoF1DM2UQP9NG63K+5x4zmCX7v/K6QQsIUeY
-5okDe7v+x2Tv7ek4tYUBzyvqe0tHxHHNTwi0eM38hiLcnFO7OpT4gjDuClaQaqHk
-lJuhekIbyh45iY5Z0BVi1Moh+kOMvo1476fE34H2R9xgfTeVB2Yu8aiAhkcN5MZB
-2TrZevptTlq+i/klOTbdYz0lcrYwtJvYY+BaIig1DIkLskaAtDdXLVnDg7iveCCb
-rWejHOSFxZpQpysAhyJ4WXCCg69sSA/TF0OoMUa3p3grmSaVZMvRwGWWZbUdaSsc
-Nje40ISXlxqyyxb1hRKVhHiTbzdX3uAw3g2ym2UwQ6hlcy710eJpbE3WZyl6JO39
-qz5NFYg3sdyfShY1dHraozTnVyBCisirExk6Z9lbaDTyaMr1gLyhW8btN2Vp6JRH
-wP2ruF3evc6XBEq1y8/XvUObSnjeo1E1vT7Z3Kk9ISXVW6teq0NTGtmPVGeth8p2
-vB0uy+1PnQOPJP2nYy9VsJZeYEPcAZ6kQqxu4kSP6LQCI72qZXo=
-=MLkC
+iQIzBAEBCgAdFiEE8fOdUaz8J3V79NkhRF0dqUITHA4FAmsktBgACgkQRF0dqUIT
+HA6EGA/9HR6MKXdyC+f9gIT+5PNNwewm8Rs73G9rlZOib3gcbDAbI7aeriPVYA2Y
+Y964uyTAxGQ1EVxqepEcpc5+JpRdIpYzJF11VmKSuOSeeovIUPbsPR8nsw6yLHjb
+WuPy/BW5dPrLHRP0FNJWF6NXQgEvKydVdIwABaNNfkp2bZQvVWTSvknNZ5mtlC69
+zbY2C8uiH0aswZQ7BGaDlfyklthcJOTdV5NMpculpD9iloV466bFke+CotafDs3W
+puvssPqrRenqvNS7Z8hLvRQ8kiB+BCbR5nYGgS/vYn4a8qFKlpKKNOiPzenH02Ft
+gIgU6QgM/y2eNuD116w+1Mfa4ocuPA026/NchJuR6llV/rfQONWtU6eM7OU/b9ve
+n0a6tqRljo7nudQ3jMyeaxrIHzfKO7TO3TdRP9KxBP4rDM5syqdpVb1wuSd/n/IH
+moDZakmc2+4e3kdUvkZzU/HX7DDe3TgckgyvPYGOf3A6bBpiHJarh4r7pXNXptex
+ckBkKPwpVnZ4E2JPdvqhgLnVn+TjaY/dmMjhShdACsfpPccC6wKAstphOxqEqj3R
+8Ysxyop1Eg3AOdNMj2l5DVcCcOTBV07ql+OwQMcLvnVTgbOlH411FnCB1CHEKDrK
+Kn1D1TomgaIk8EcEdKLZbkJabPPjozqTHT46Z+AqrUVdbNUbaDg=
+=EJm6
 -----END PGP SIGNATURE-----
