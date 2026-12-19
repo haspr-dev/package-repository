@@ -1,0 +1,49 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Haspr
+Label: Haspr
+Suite: noble
+Codename: noble
+Architectures: amd64 arm64 all
+Components: main
+Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
+Date: Sat, 19 Dec 2026 11:36:45 +0000
+MD5Sum:
+ 6be08f913499af1f4bf774ef45ac587f       29 main/binary-all/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
+ fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ a24178c89e69cc8be2ed300ca4dd801b      583 main/binary-arm64/Packages.gz
+ 086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ 273ec8df20bae0fd9ccd0063a47b1c53      583 main/binary-amd64/Packages.gz
+ f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
+ 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
+ b2e68ab5caa056ff1028c83e892e793c      865 Release
+SHA256:
+ 85cc4babb370070762c3ef1d53ca785dd348b1d72f821e668efb1e6d8057ff78       29 main/binary-all/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
+ 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ 19d41bf991a86378222408cad8c5668cb34afd01266d79e265ffc8865c42b707      583 main/binary-arm64/Packages.gz
+ 9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ 3bcba999ef702739e056c167e2daa1720fc3960f558a575b589c0d8a761408a8      583 main/binary-amd64/Packages.gz
+ 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
+ b34663c2b1e9effbd98bf0932203ae5659d0e6023f202ebfef30d36b8f49e8d4     1842 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE8fOdUaz8J3V79NkhRF0dqUITHA4FAmsmbE0ACgkQRF0dqUIT
+HA6jEA/+OyB9tk2b43Mdbp7Vu5jbBoBDSsk/g9jz+6REF6Xgdx8CJNmSzWnqcVDa
+pAyEipfBr/jlEvUQkolSTMGBcNva5DJoT+m6veus+BxmWnSsuTTND1rmunvfWkX1
+FyrLg264aWXUOX35If2pVNopRCMPN0vexnP8h7SbMxBZJyOsdIaYsXdS+c9882Bm
+c3SANOZC/iSdeSfhNBMfmFa/FNd+kEwPC5v1kBtbEuci4/oY4wA8lWUDK2yqkZX8
+b1W/prm5UTXjZeNgHb8EJCRKey6OCUtc0taHvv/ygqxKjN6GJ7AeA1Z2ZTIl8CEr
+nPfw0jZcZJWLzx2gIzVN0m8F3/uCZOQPd5dqBGkpLlO3SfOlRD/H36zC+0zNMIXD
+4YPWSidW68uRR+3NnkpPJPTq433s8mHOh7171VYc9SuGQTMZkIJzHc9a+nWtPyOp
+4WWA84eYKdwct8tosYVKgad3Ll4XXsyMFJhKwsPYt5p27XumPkmdGEC2KE/duAej
+HNPkFY+nwoI39Iqa1i0G4xHFU8hWBqM55XaY4Pq9o0SZtteyBp664L5seTXtOxnA
+i1ZdJJ61CT/mzmsbEtoT4IYO1uSwYxdBA318aVzebmKxU78M5+XTouag6rZbvMSS
+Lytfg++BIYG2cjnovSyT0pY9XvZiFTtw9+2FCaoPPT1acNwTBtU=
+=CU2m
+-----END PGP SIGNATURE-----
