@@ -5,26 +5,26 @@ Codename: stable
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Thu, 24 Dec 2026 05:11:41 +0000
+Date: Thu, 24 Dec 2026 13:24:53 +0000
 MD5Sum:
- 887fc56893e39bf940135dcceb3366d9       29 main/binary-all/Packages.gz
+ 3337bd7957b30ff1dce511b313993fff       29 main/binary-all/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
  fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
- 50911ea1c10651cfc5e55a6469a946cc      583 main/binary-arm64/Packages.gz
+ 2552d0cd265349b4eb4457b9ca1c4c20      583 main/binary-arm64/Packages.gz
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
  e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
- 5f9ddb5c531fce3ed749e2a646313c90      583 main/binary-amd64/Packages.gz
+ 440cb5b9b204c855fcde9801340dab49      583 main/binary-amd64/Packages.gz
  f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
  063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
- 3a508034691cffd49774680e8b6c8015      867 Release
+ 6ff47d4ef1f0587da3a0a941a95e9823      867 Release
 SHA256:
- 724fb2b84bf577fd03c5b0636f830520f833bcbcdd998e968d7f7f6e8d7bb5d6       29 main/binary-all/Packages.gz
+ 79f31769352cea324ef63be3c40987fab3b07f230ec3efff8f0a3d152d72f1d8       29 main/binary-all/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
  230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
- 0b9eb88ff4abf1a4338529f211300d7bb037d6e6990d0c6c7247e0cabe61857e      583 main/binary-arm64/Packages.gz
+ 559a58ea2bfca1b42adb6cee7532851d73b3f4b7bfa1af1818b1deb71b5f846f      583 main/binary-arm64/Packages.gz
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
  1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
- 19e81da30dad13d563a6b0eb2fc25ed10a53cf0e99e6a06c439a34c26064b619      583 main/binary-amd64/Packages.gz
+ f5ab12020b905d49ff3ebc325d9f08015ae05b8d70bf6edd36191b3afd0fd05e      583 main/binary-amd64/Packages.gz
  8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
  f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
- a2fbd72bec328886ad423aeb04a9ca8e18c85e53a993e6ace7dde9efbb69b9fb     1844 Release
+ 0b223145970a95a8ceefe3761102c17e6ab59a38170a0c99a75f3ede8f59f99d     1844 Release
