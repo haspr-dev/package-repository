@@ -1,0 +1,30 @@
+Origin: Haspr
+Label: Haspr
+Suite: bookworm
+Codename: bookworm
+Architectures: amd64 arm64 all
+Components: main
+Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
+Date: Sat, 26 Dec 2026 12:34:46 +0000
+MD5Sum:
+ ee847d88b00d989bc3cbe48a0762830c       29 main/binary-all/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
+ fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ 77b4d7d38057610a751eb452b3349683      583 main/binary-arm64/Packages.gz
+ 086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ 5998f6436d5a6f61bef33cc6484964ae      583 main/binary-amd64/Packages.gz
+ f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
+ 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
+ 66d5e413c5301690961d4465009204a8      871 Release
+SHA256:
+ 8f6e3c4b05fb0813266f3a1133d3ab16831fd4a79244ef196291a3a26313f557       29 main/binary-all/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
+ 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ f408ebbf380ed6cde609a7016f43973e0e76ae66ac89d9c6946fe5f1e8522dfe      583 main/binary-arm64/Packages.gz
+ 9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ e6545ae1f54301917131fe8e5e846634c2b671652911697cb1a4cec02a1f2514      583 main/binary-amd64/Packages.gz
+ 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
+ 36560453a65de87438185212f94cb1f35684fd09667b8f26a665bd7b87d1d80c     1848 Release
