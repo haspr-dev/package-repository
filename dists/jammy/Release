@@ -5,26 +5,26 @@ Codename: jammy
 Architectures: amd64 arm64 all
 Components: main
 Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
-Date: Tue, 29 Dec 2026 01:32:52 +0000
+Date: Tue, 29 Dec 2026 14:40:42 +0000
 MD5Sum:
- 8e95b149dbe37c41952d5b022eb06656       29 main/binary-all/Packages.gz
+ 606e49eacdbad667db8975e71081c89d       29 main/binary-all/Packages.gz
  d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
  fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
- f7d158e05cf530ffa355115a6ccd994e      583 main/binary-arm64/Packages.gz
+ c48f967a8ab379b0bc0da08f573c9736      583 main/binary-arm64/Packages.gz
  086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
  e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
- d1b642029b0a5aa7862d30b2b869a8e3      583 main/binary-amd64/Packages.gz
+ 51801ee4974091e36be4ba016d364adb      583 main/binary-amd64/Packages.gz
  f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
  063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
- 9487a2be0acd95bc6a91d1fbf5f5f27c      865 Release
+ d27c0df039ccd6d6a932a59dbe44ebc0      865 Release
 SHA256:
- 7d98d7411ef3998aa94511547d16a8d8447f1cc30a5fe903cdde9e41e36e90d6       29 main/binary-all/Packages.gz
+ 4a0922b2340e365e7214505e3f724a6861aaab039ac8fda0bfce982f2a2d150c       29 main/binary-all/Packages.gz
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
  230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
- 6db4990e9a88ca5e1c30a486a1bf4d1ff77e69f14cf5f55e29298d214428213a      583 main/binary-arm64/Packages.gz
+ a26275a5f51f1b3ee4d6e768c43146afe01a064d842ed2d87ffacec4396891b4      583 main/binary-arm64/Packages.gz
  9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
  1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
- 685faaefe957401201d246fc661b015ebf59e33d17319c85bc088611b528151e      583 main/binary-amd64/Packages.gz
+ 9df6a120a659c79c2670cf63230e1ada1515d12ad69da62980e50e63bf7d9676      583 main/binary-amd64/Packages.gz
  8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
  f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
- 3b5af5d716abb7c6156b21bda3c0232f9cb71a462d5786d9dfe9342dd03e0d5b     1842 Release
+ 715d4acb9d992259afa29c1ab58c56d5c1bdd5b8e3183ae2e2ecf35f565b8a39     1842 Release
