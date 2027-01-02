@@ -1,0 +1,30 @@
+Origin: Haspr
+Label: Haspr
+Suite: trixie
+Codename: trixie
+Architectures: amd64 arm64 all
+Components: main
+Description: Official Debian and Ubuntu packages for Haspr (haspr-api, go-haspr-cli)
+Date: Sat, 02 Jan 2027 13:10:34 +0000
+MD5Sum:
+ dd615c83a8bff3d9c76345f11b5bae7f      237 Release
+ 063287201b2354699acfe229a752201d       36 main/binary-amd64/Release
+ f9fa9072ccdec7af1114fe3a16240f38     1189 main/binary-amd64/Packages
+ 20084ba9695046d0204e829087b5f4d2      583 main/binary-amd64/Packages.gz
+ fd6c39cdd73487cd1f9cd62bde016f35       34 main/binary-all/Release
+ d41d8cd98f00b204e9800998ecf8427e        0 main/binary-all/Packages
+ 11b7636386cd0addfff6b7b50c2c246a       29 main/binary-all/Packages.gz
+ e89c28b1abf5bb6bbd1e9a3ebe9fe004       36 main/binary-arm64/Release
+ 086fe273ac764051acd2b3cda8fbf2bb     1187 main/binary-arm64/Packages
+ 999581efed52247fbaa20becabf5b15f      583 main/binary-arm64/Packages.gz
+SHA256:
+ af455478371d6b93af868fddee21fda53434a4f4f0c8c911afb62fd22d73f7e0      926 Release
+ f4aafa353a338baedf9e98523c13d7ffeda979ec3cf745f9fad977dd770595c8       36 main/binary-amd64/Release
+ 8af2bc6e08e662a39f018903bf3b97cc2fc056fad2164015eabc1736a6ca3667     1189 main/binary-amd64/Packages
+ b89da9e1646ab4c5dccf91fe6789583f02201ea4901226610a07cdb3c18e29ad      583 main/binary-amd64/Packages.gz
+ 230e6650876caa74b08524de8c20d64a987a4e8e1a67501124dcb5ddbcd62f97       34 main/binary-all/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/binary-all/Packages
+ 0780293e01cf10b00e3d152e5fb67baf127bc75ff3d8823fbe920d1570791e80       29 main/binary-all/Packages.gz
+ 1d2a5a16922021225a06cc93f71f6e6008afdf7049fe22e22d7e98be73c59edf       36 main/binary-arm64/Release
+ 9fdc6938fff9d68f73740260008722f806c49df34c8e2e8442dd725ee6d7d454     1187 main/binary-arm64/Packages
+ 9e5a1a9de108214aa6b1f8c809ef38813c33834bf135b2978e4e8a81b7119070      583 main/binary-arm64/Packages.gz
